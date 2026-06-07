@@ -67,7 +67,8 @@ GitHub 仓库：`https://github.com/wzgig/fitness-training-notes`
 
 - 已完成：初始化本地 Git 仓库。
 - 已完成：创建公开 GitHub 仓库 `wzgig/fitness-training-notes`。
-- 待完成：提交并推送首次项目快照。
+- 已完成：首次提交 `137dd10`，提交信息为 `docs: initialize fitness training notes`。
+- 已完成：推送 `main` 到 `origin/main`，并建立上游跟踪关系。
 
 后续建议：
 
